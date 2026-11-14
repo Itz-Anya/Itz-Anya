@@ -13,7 +13,7 @@
 </a>
 
 <a href="https://github.com/Itz-Anya">
-  <img src="https://anya-github-stats.vercel.app/api/about?username=Itz-Anya&theme=pastel_rainbow&query=Name%3A+Ananya%0AAge%3A+16%0AMe%3A+High+School+Student+%F0%9F%8F%AB%0ALocation%3A+Earth%0A%0APersonality%3A+Chill%2C+lazy+%F0%9F%98%B4+but+creative+when+it+matters.%0A%0ALoves%3A+Eating+%F0%9F%8D%94%2C+Bots+%F0%9F%A4%96%2C+Websites+%F0%9F%8C%90%2C+Music+%F0%9F%8E%B6%0AHobbies%3A+Eating%2C+Sleeping%2C+Coding%2C+Late-night+scrolling+%F0%9F%93%B1%0A%0ASkills%3A+HTML%2C+CSS%2C+JavaScript%2C+Python%2C+Typescript+%0ALearning%3A+Backend+development+%26+UI%2FUX+%F0%9F%8E%A8%0A%0ATelegram%3A+%40SylveonHere%0AStatus%3A+Probably+Eating+or+sleeping+%F0%9F%98%8C&font=Playfair+Display&randompfp=true" alt="Itz-Anya GitHub About" width="100%" />
+  <img src="https://anya-github-stats.vercel.app/api/about?username=Itz-Anya&theme=pastel_rainbow&query=Name%3A+Ananya%0AAge%3A+17%0AMe%3A+High+School+Student+%F0%9F%8F%AB%0ALocation%3A+Earth%0A%0APersonality%3A+Chill%2C+lazy+%F0%9F%98%B4+but+creative+when+it+matters.%0A%0ALoves%3A+Eating+%F0%9F%8D%94%2C+Bots+%F0%9F%A4%96%2C+Websites+%F0%9F%8C%90%2C+Music+%F0%9F%8E%B6%0AHobbies%3A+Eating%2C+Sleeping%2C+Coding%2C+Late-night+scrolling+%F0%9F%93%B1%0A%0ASkills%3A+HTML%2C+CSS%2C+JavaScript%2C+Python%2C+Typescript+%0ALearning%3A+Backend+development+%26+UI%2FUX+%F0%9F%8E%A8%0A%0ATelegram%3A+%40SylveonHere%0AStatus%3A+Probably+Eating+or+sleeping+%F0%9F%98%8C&font=Playfair+Display&randompfp=true" alt="Itz-Anya GitHub About" width="100%" />
 </a>
 
 
