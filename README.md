@@ -1,5 +1,3 @@
-
-
 <div align="center">
   <img src="https://anya-github-stats.vercel.app/api/typing?text=Welcome+to+my+profile&font=Fraunces&color=FF6EC7&size=59&center=true" alt="Typing" />
 </div>
